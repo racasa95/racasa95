@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Casa 🎬
 
-<!--
-**racasa95/racasa95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Co-Founder & Creative Director at [TheMomentum®](https://themomentum.ch)**, a brand experience agency in Bern for sport and lifestyle brands.
 
-Here are some ideas to get you started:
+I find good stories and turn them into content that moves people. Video producer by trade. These days I also build my own AI workflows: Claude skills, small automations and systems that let a two-person agency work like a bigger one.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Currently
+
+- Building TheMomentum: brand experiences, entertainment and activations for sport and lifestyle brands
+- Automating agency ops with AI: daily briefings, weekly planning, lead capture
+- Shooting and editing everything from merch shoots to brand films
+
+---
+
+[![TheMomentum](https://img.shields.io/badge/TheMomentum-000000?style=flat&logo=googlechrome&logoColor=white)](https://themomentum.ch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-casablanca)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/shotbycasa)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/raph_casablanca)
